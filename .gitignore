@@ -15,3 +15,12 @@ gradle-app.setting
 
 # pet the gradle puppy
 $gradle-puppy.jar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment secrets — never commit
+.env
